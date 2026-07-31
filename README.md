@@ -12,7 +12,7 @@ juanchilito1235@gmail.com &nbsp;|&nbsp; [github.com/jfelipechilito](https://gith
 
 ## English
 
-I'm a Systems Engineering student (6th semester) building a solid foundation in backend development, with a growing focus on integrating AI/LLMs into real applications — APIs, databases, authentication, and increasingly, retrieval-augmented systems.
+I'm a Systems Engineering student (6th semester) building a solid foundation in backend development, with a growing focus on integrating AI/LLMs into real applications: APIs, databases, authentication, and increasingly, retrieval-augmented systems.
 
 **What I'm currently working on:**
 - Building backend APIs with proper testing, CI/CD, and deployment (not tutorial-only projects)
@@ -29,7 +29,7 @@ Check my pinned repositories below for my most representative work.
 
 ## Español
 
-Soy estudiante de Ingeniería de Sistemas (6to semestre), construyendo una base sólida en desarrollo backend, con foco creciente en integrar IA/LLMs a aplicaciones reales — APIs, bases de datos, autenticación y, cada vez más, sistemas de recuperación aumentada (RAG).
+Soy estudiante de Ingeniería de Sistemas (6to semestre), construyendo una base sólida en desarrollo backend, con foco creciente en integrar IA/LLMs a aplicaciones reales: APIs, bases de datos, autenticación y, cada vez más, sistemas de recuperación aumentada (RAG).
 
 **En qué estoy trabajando actualmente:**
 - Construyendo APIs backend con testing real, CI/CD y despliegue (no solo proyectos de tutorial)
