@@ -1,10 +1,10 @@
 <div align="center">
 
-# Hi, I'm Juan Felipe Chilito Hoyos 👋
+# Hi, I'm Juan Felipe Chilito Hoyos 
 
 ### Systems Engineering student focused on Backend Development + AI Integration
 
-📧 juanchilito1235@gmail.com &nbsp;|&nbsp; 🔗 [github.com/jfelipechilito](https://github.com/jfelipechilito)
+juanchilito1235@gmail.com &nbsp;|&nbsp; [github.com/jfelipechilito](https://github.com/jfelipechilito)
 
 </div>
 
@@ -23,7 +23,7 @@ I'm a Systems Engineering student (6th semester) building a solid foundation in 
 
 **Currently learning:** FastAPI/Node.js, Docker, CI/CD with GitHub Actions, LLM integration
 
-📌 Check my pinned repositories below for my most representative work.
+Check my pinned repositories below for my most representative work.
 
 ---
 
@@ -40,4 +40,4 @@ Soy estudiante de Ingeniería de Sistemas (6to semestre), construyendo una base 
 
 **Aprendiendo actualmente:** FastAPI/Node.js, Docker, CI/CD con GitHub Actions, integración de LLMs
 
-📌 Revisá mis repositorios fijados abajo para ver mi trabajo más representativo.
+Revisá mis repositorios fijados abajo para ver mi trabajo más representativo.
